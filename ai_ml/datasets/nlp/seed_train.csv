@@ -1,0 +1,120 @@
+text,label
+There is a huge pothole in the middle of the road,pothole
+Pothole causing huge traffic,pothole
+A deep pothole near the bus stop is damaging vehicles,pothole
+Big crater on the road filled with water after rain,pothole
+Two wheeler riders are falling because of the pothole,pothole
+Pothole near the signal is causing traffic jam every evening,pothole
+Large hole in the road surface near my house,pothole
+Potholes all along the main road making driving dangerous,pothole
+A pothole has formed after the pipeline work,pothole
+deep pit on road near school gate,pothole
+pothole leading to accidents at night,pothole
+cars are swerving to avoid a big pothole,pothole
+ರಸ್ತೆಯ ಮಧ್ಯದಲ್ಲಿ ದೊಡ್ಡ ಗುಂಡಿ ಇದೆ,pothole
+ಗುಂಡಿಯಿಂದ ಟ್ರಾಫಿಕ್ ಜಾಮ್ ಆಗುತ್ತಿದೆ,pothole
+ರಸ್ತೆ ಗುಂಡಿಯಲ್ಲಿ ಬೈಕ್ ಸವಾರರು ಬೀಳುತ್ತಿದ್ದಾರೆ,pothole
+The road surface is completely broken and uneven,damaged_road
+Road has cracks everywhere and the tar is peeling off,damaged_road
+The asphalt has worn out and the road is full of loose gravel,damaged_road
+Road dug up for cable work and never restored,damaged_road
+The road edge has collapsed near the drain,damaged_road
+Badly damaged road causing slow traffic,damaged_road
+Cracked and sunken road stretch near the market,damaged_road
+the newly laid road is already broken,damaged_road
+ರಸ್ತೆ ಸಂಪೂರ್ಣ ಹಾಳಾಗಿದೆ,damaged_road
+ಡಾಂಬರು ಕಿತ್ತು ಹೋಗಿದೆ ರಸ್ತೆ ಹದಗೆಟ್ಟಿದೆ,damaged_road
+Garbage has accumulated near our school,garbage
+Waste is dumped on the roadside and stinking,garbage
+Garbage not collected for a week in our street,garbage
+Overflowing dustbin near the bus stand,garbage
+Plastic waste and trash piled up at the corner,garbage
+Stray dogs are spreading garbage all over,garbage
+Garbage heap causing bad smell and mosquitoes,garbage
+people are burning garbage on the vacant plot,garbage
+construction debris and waste dumped on footpath,garbage
+ಕಸ ವಾರದಿಂದ ಸಂಗ್ರಹಿಸಿಲ್ಲ,garbage
+ರಸ್ತೆ ಬದಿಯಲ್ಲಿ ಕಸದ ರಾಶಿ ಇದೆ,garbage
+ಶಾಲೆಯ ಹತ್ತಿರ ಕಸ ತುಂಬಿದೆ,garbage
+Water is leaking from a broken pipe,water_leakage
+Drinking water pipeline burst and water is wasting,water_leakage
+Continuous water leakage from the main line on the road,water_leakage
+Water supply pipe is damaged and leaking for days,water_leakage
+Clean water gushing out from underground pipe,water_leakage
+Leaking water valve near the junction,water_leakage
+pipe leak causing water to flow on the road,water_leakage
+tap water connection pipe broken and leaking,water_leakage
+ಕುಡಿಯುವ ನೀರಿನ ಪೈಪ್ ಒಡೆದು ನೀರು ಪೋಲಾಗುತ್ತಿದೆ,water_leakage
+ಪೈಪ್‌ನಿಂದ ನೀರು ಸೋರಿಕೆ ಆಗುತ್ತಿದೆ,water_leakage
+Sewage is overflowing from the manhole,sewage_overflow
+Drainage is blocked and dirty water is on the road,sewage_overflow
+Open drain overflowing with sewage near houses,sewage_overflow
+Underground drainage chamber overflowing and stinking,sewage_overflow
+Manhole cover broken and sewage flowing out,sewage_overflow
+Blocked drain causing foul smell in the area,sewage_overflow
+gutter water overflowing into the street,sewage_overflow
+ಒಳಚರಂಡಿ ತುಂಬಿ ಕೊಳಚೆ ನೀರು ರಸ್ತೆಗೆ ಹರಿಯುತ್ತಿದೆ,sewage_overflow
+ಮ್ಯಾನ್‌ಹೋಲ್ ತುಂಬಿ ಹರಿಯುತ್ತಿದೆ,sewage_overflow
+The streetlight has not been working for three days,streetlight
+Street lamp is not working and the road is dark at night,streetlight
+Streetlight pole light keeps flickering,streetlight
+All streetlights on our road are off,streetlight
+Broken street light near the park,streetlight
+lamp post bulb fused and area is dark,streetlight
+streetlights are on during daytime wasting power,streetlight
+ಬೀದಿ ದೀಪ ಮೂರು ದಿನಗಳಿಂದ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ,streetlight
+ರಾತ್ರಿ ಬೀದಿ ದೀಪ ಇಲ್ಲದೆ ಕತ್ತಲೆ,streetlight
+An electrical pole has fallen across the road,electrical
+Live electric wire hanging low over the street,electrical
+Electricity pole is tilted and may fall,electrical
+Transformer is sparking and making noise,electrical
+Electric cables snapped after the storm,electrical
+Open electrical junction box near the footpath,electrical
+current pole damaged by a truck,electrical
+sparks from the overhead power line,electrical
+ವಿದ್ಯುತ್ ಕಂಬ ರಸ್ತೆಗೆ ಬಿದ್ದಿದೆ,electrical
+ವಿದ್ಯುತ್ ತಂತಿ ಕೆಳಗೆ ನೇತಾಡುತ್ತಿದೆ,electrical
+ಟ್ರಾನ್ಸ್‌ಫಾರ್ಮರ್‌ನಿಂದ ಕಿಡಿ ಬರುತ್ತಿದೆ,electrical
+The traffic signal is not working,traffic_signal
+Signal lights at the junction are off,traffic_signal
+Traffic light stuck on red for a long time,traffic_signal
+The signal is blinking yellow continuously,traffic_signal
+Traffic signal pole damaged and lights not visible,traffic_signal
+Signal not working causing traffic chaos at the circle,traffic_signal
+pedestrian signal at crossing is broken,traffic_signal
+ಟ್ರಾಫಿಕ್ ಸಿಗ್ನಲ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ,traffic_signal
+ಸಿಗ್ನಲ್ ದೀಪ ಆಫ್ ಆಗಿದೆ,traffic_signal
+A tree has fallen on the road,fallen_tree
+Big branch is hanging dangerously over the footpath,fallen_tree
+Tree uprooted after heavy rain blocking the road,fallen_tree
+Dry tree may fall on parked vehicles,fallen_tree
+fallen tree branch blocking traffic,fallen_tree
+tree collapsed on the compound wall,fallen_tree
+ಮರ ರಸ್ತೆಗೆ ಉರುಳಿ ಬಿದ್ದಿದೆ,fallen_tree
+ಮರದ ಕೊಂಬೆ ಬೀಳುವ ಸ್ಥಿತಿಯಲ್ಲಿದೆ,fallen_tree
+The road is flooded after rain,flooding
+Rainwater stagnating knee deep near the underpass,flooding
+Waterlogging in our layout every time it rains,flooding
+Storm water drain overflowing and street submerged,flooding
+houses flooded because rain water is not draining,flooding
+water logging at the junction causing traffic,flooding
+ಮಳೆ ನೀರು ರಸ್ತೆಯಲ್ಲಿ ನಿಂತಿದೆ,flooding
+ಅಂಡರ್‌ಪಾಸ್ ಜಲಾವೃತವಾಗಿದೆ,flooding
+Bus shelter roof is broken,public_infrastructure
+Footpath slabs are broken and missing,public_infrastructure
+Park bench and compound wall damaged,public_infrastructure
+Public toilet is damaged and unusable,public_infrastructure
+Railing of the bridge is broken,public_infrastructure
+damaged footbridge steps near the station,public_infrastructure
+ಬಸ್ ತಂಗುದಾಣದ ಮೇಲ್ಛಾವಣಿ ಮುರಿದಿದೆ,public_infrastructure
+ಪಾದಚಾರಿ ಮಾರ್ಗದ ಕಲ್ಲುಗಳು ಮುರಿದಿವೆ,public_infrastructure
+hello,unknown
+test,unknown
+my phone is not working,unknown
+I want to apply for a job,unknown
+what is the weather today,unknown
+nice selfie at the mall,unknown
+my cat is cute,unknown
+please call me back,unknown
+food at the restaurant was cold,unknown
+asdfgh,unknown

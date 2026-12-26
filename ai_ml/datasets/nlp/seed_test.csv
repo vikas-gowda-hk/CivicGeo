@@ -1,0 +1,28 @@
+text,label
+massive traffic congestion because of a pothole near the circle,pothole
+vehicles getting damaged by a pothole outside the temple,pothole
+there's a dangerous hole on the highway service road,pothole
+ಮನೆ ಮುಂದೆ ರಸ್ತೆಯಲ್ಲಿ ಗುಂಡಿ,pothole
+the whole stretch of road is broken and bumpy,damaged_road
+road surface eroded after monsoon,damaged_road
+rubbish lying uncollected near the temple,garbage
+dustbins overflowing near hospital,garbage
+ಕಸ ಸುರಿಯಲಾಗಿದೆ,garbage
+a pipe has burst and water is flowing everywhere,water_leakage
+water main leaking near the bakery,water_leakage
+dirty sewage water overflowing from the drain,sewage_overflow
+manhole spilling waste water,sewage_overflow
+street light outside my home is dead,streetlight
+no lights on the street at night,streetlight
+power line has snapped and is lying on the road,electrical
+electric pole leaning dangerously,electrical
+signal at the junction is dead,traffic_signal
+traffic lights not functioning at the crossing,traffic_signal
+huge tree fell during the storm,fallen_tree
+branch about to break over the bus stop,fallen_tree
+street is under water after the downpour,flooding
+rain water not draining and road submerged,flooding
+broken footpath tiles near the college,public_infrastructure
+bus stop seat is damaged,public_infrastructure
+good morning,unknown
+I lost my wallet,unknown

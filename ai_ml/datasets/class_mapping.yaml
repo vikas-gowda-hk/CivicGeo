@@ -1,0 +1,46 @@
+# Map each downloaded source folder (ai_ml/datasets/raw/<source>/<original_class>/)
+# to a project category. Fill license/url/verified from the dataset's own page
+# BEFORE training. Do not train on sources whose license you have not confirmed.
+#
+# Candidate sources (verify availability + license yourself; counts are computed
+# by prepare_dataset.py, never typed in by hand):
+#   - RDD2022 road damage (CRDDC 2022)     https://github.com/sekilab/RoadDamageDetector
+#   - TACO trash in the wild               https://github.com/pedropro/TACO   (annotations CC BY 4.0; check image licences)
+#   - TrashNet                             https://github.com/garythung/trashnet
+#   - Roboflow Universe / Kaggle datasets for potholes, water leakage, fallen trees,
+#     flooding, streetlights, traffic lights, electric poles (licence varies per dataset)
+#   - Your own photos taken in Mysuru / Bengaluru (best for the 'Indian street' domain)
+#   - 'unknown' class: selfies/food/animals/indoor scenes from a permissively
+#     licensed set (e.g. a subset of COCO val images, CC BY 4.0) - not street scenes.
+#
+# Object-detection sources (RDD2022, TACO) must first be converted to crops or
+# whole-image labels with ai_ml/preprocessing/detection_to_classification.py.
+
+sources:
+  own_photos:
+    url: "local"
+    license: "Owned by the project team"
+    verified: true
+    classes:
+      pothole: pothole
+      damaged_road: damaged_road
+      garbage: garbage
+      water_leakage: water_leakage
+      sewage_overflow: sewage_overflow
+      streetlight: streetlight
+      electrical: electrical
+      traffic_signal: traffic_signal
+      fallen_tree: fallen_tree
+      flooding: flooding
+      public_infrastructure: public_infrastructure
+      unknown: unknown
+  # example of a third-party source:
+  # rdd2022_crops:
+  #   url: "https://github.com/sekilab/RoadDamageDetector"
+  #   license: "<fill from source>"
+  #   verified: false
+  #   classes:
+  #     D40: pothole        # D40 = pothole in RDD labelling
+  #     D00: damaged_road   # longitudinal crack
+  #     D10: damaged_road   # transverse crack
+  #     D20: damaged_road   # alligator crack

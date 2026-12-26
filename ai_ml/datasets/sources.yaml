@@ -1,0 +1,69 @@
+# Image data sources for the CivicGeo AI image classifier.
+# Researched 18 Dec 2026. Licences are copied from each source page AS SHOWN THERE.
+# `licence: verify` means the page did not show one in our check. Open the URL and record it
+# before you publish anything. The download script records the licence the Roboflow API reports.
+#
+# Mapping rules for each source:
+#   map:   {original_class_name: project_category | drop}   (exact match, case-insensitive)
+#   default: project category for classes not listed in `map` (omit = drop unknown classes)
+#   drop_if_contains: substrings that force `drop` for unlisted classes (e.g. "non", "clean")
+#   max_images: cap per source, so one source cannot dominate a class
+# Detection / segmentation sources: the label comes from the mapped class with the largest
+# total box area. Small objects (largest box < 15 % of the image) are saved as padded crops,
+# larger ones as whole images.
+
+huggingface:
+  - id: Programmer-RD-AI/road-issues-detection-dataset
+    url: https://huggingface.co/datasets/Programmer-RD-AI/road-issues-detection-dataset
+    licence: "CC0-1.0 (as stated on the HF card; it aggregates Roboflow/Kaggle/Mendeley sources, see note in DATASET_INVENTORY.md)"
+    kind: folders
+    folders:                       # sub-folder of data/ -> project category
+      "Road Issues/Pothole Issues": pothole
+      "Road Issues/Damaged Road issues": damaged_road
+      "Road Issues/Broken Road Sign Issues": public_infrastructure
+      "Public Cleanliness + Environmental Issues/Littering Garbage on Public Places Issues": garbage
+      "Public Cleanliness + Environmental Issues/Vandalism Issues": public_infrastructure
+    max_images: 2000
+  - id: manot/pothole-segmentation
+    url: https://huggingface.co/datasets/manot/pothole-segmentation
+    licence: "verify (Roboflow export; card lists 819 images)"
+    kind: coco_zips
+    default: pothole
+    max_images: 800
+
+roboflow:   # workspace/project as in https://universe.roboflow.com/<workspace>/<project>
+  - {project: dennas-workspace/damaged-road-assets, licence: "CC BY 4.0",
+     map: {pothole: pothole, "damaged lightpole": streetlight, "damaged traffic sign": public_infrastructure, "damaged traffic signal": traffic_signal}}
+  - {project: zbxxx/pipe-leak, licence: verify, default: water_leakage, drop_if_contains: [normal, "no leak", "no_leak"]}
+  - {project: b-pavve/pipe-leak, licence: verify, default: water_leakage, drop_if_contains: [normal, "no leak", "no_leak"]}
+  - {project: ml-team-wqe1t/water_leakage_detection, licence: verify, default: water_leakage, drop_if_contains: [normal]}
+  - {project: school-yfphj/water-leak, licence: verify, default: water_leakage, drop_if_contains: [normal]}
+  - {project: khz-b8wss/drain-overflow-frhtd, licence: "MIT",
+     map: {"drainage overflow(repair)": sewage_overflow, "open drainage(overflowing)": sewage_overflow,
+           "closed manhole(not overflowing)": drop, "open drainage(not overflowing)": drop, "fake manhole": drop}}
+  - {project: sewagedata/sewage_leak, licence: verify, default: sewage_overflow}
+  - {project: gb-edrki/streetlight-igcyd, licence: verify, map: {light_off: streetlight, light_on: streetlight}}
+  - {project: sashank-s/streetlight-night, licence: verify, default: streetlight}
+  - {project: infosys-uyzkr/electric-pole-damages, licence: "CC BY 4.0",
+     map: {damaged: electrical, "foreign object": electrical, "sparked transformer": electrical, undamaged: electrical}}
+  - {project: ghost-gsj7h/ghost03-utility-pole, licence: "CC BY 4.0", map: {pole_broken: electrical, pole: electrical}}
+  - {project: trafficlight-ggyas/traffic_light_classfication, licence: "CC BY 4.0", default: traffic_signal}
+  - {project: visual-deformity/fallen-trees-pka1c, licence: "CC BY 4.0", default: fallen_tree}
+  - {project: steve-chun/fallen-trees-1dfmg, licence: "Public Domain", default: fallen_tree}
+  - {project: cityops/water-logging-go16i, licence: verify, default: flooding}
+  - {project: abhishek-mandal-mc0t0/water-logging-on-road, licence: verify, default: flooding}
+  - {project: aditya-8hbxt/flood-hwe2l, licence: "CC BY 4.0", default: flooding}
+  - {project: myroboflow/flood-ygkez, licence: "CC BY 4.0", default: flooding, drop_if_contains: [non, "not", normal, dry]}
+
+rdd2022_india:      # remote subset of the 13.3 GB figshare zip (only India files are fetched)
+  url: https://ndownloader.figshare.com/files/38030910
+  page: https://figshare.com/articles/dataset/RDD2022_-_The_multi-national_Road_Damage_Dataset_released_through_CRDDC_2022/21431547
+  licence: "verify (figshare API shows no licence field); cite Arya et al. 2022/2024"
+  map: {D40: pothole, D00: damaged_road, D10: damaged_road, D20: damaged_road}
+  max_images: 2500
+
+unknown_negatives:  # unrelated photos for the 'unknown' (reject) class, streamed from Hugging Face
+  - {id: ethz/food101, split: train, take: 350, licence: "see dataset card"}
+  - {id: timm/oxford-iiit-pet, split: train, take: 350, licence: "CC BY-SA 4.0 (see dataset card)"}
+  - {id: flwrlabs/caltech101, split: train, take: 450, licence: "see dataset card"}
+  - {id: keremberke/indoor-scene-classification, split: train, take: 300, licence: "see dataset card"}

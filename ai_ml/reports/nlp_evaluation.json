@@ -1,0 +1,299 @@
+{
+  "version": "nlp-tfidf-lr-202612180441",
+  "dataset": {
+    "train_file": "/home/claude/CivicGeo_AI/ai_ml/datasets/nlp/seed_train.csv",
+    "test_file": "/home/claude/CivicGeo_AI/ai_ml/datasets/nlp/seed_test.csv",
+    "n_train": 119,
+    "n_test": 27,
+    "note": "Seed corpus hand-written for bootstrapping (English + Kannada). Not real citizen data."
+  },
+  "cv_macro_f1_train_3fold": 0.4892,
+  "test_accuracy": 0.9259,
+  "test_macro_f1": 0.9306,
+  "per_class": {
+    "damaged_road": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "electrical": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "fallen_tree": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "flooding": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "garbage": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "pothole": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "public_infrastructure": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "sewage_overflow": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "streetlight": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "traffic_signal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "unknown": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "water_leakage": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "accuracy": 0.9259259259259259,
+    "macro avg": {
+      "precision": 0.9305555555555555,
+      "recall": 0.9305555555555555,
+      "f1-score": 0.9305555555555555,
+      "support": 27.0
+    },
+    "weighted avg": {
+      "precision": 0.9259259259259259,
+      "recall": 0.9259259259259259,
+      "f1-score": 0.9259259259259259,
+      "support": 27.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "damaged_road",
+      "electrical",
+      "fallen_tree",
+      "flooding",
+      "garbage",
+      "pothole",
+      "public_infrastructure",
+      "sewage_overflow",
+      "streetlight",
+      "traffic_signal",
+      "unknown",
+      "water_leakage"
+    ],
+    "matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "errors": [
+    {
+      "text": "dustbins overflowing near hospital",
+      "true": "garbage",
+      "pred": "sewage_overflow"
+    },
+    {
+      "text": "manhole spilling waste water",
+      "true": "sewage_overflow",
+      "pred": "garbage"
+    }
+  ],
+  "trained_at": "2026-12-17T23:11:32.929330+00:00"
+}

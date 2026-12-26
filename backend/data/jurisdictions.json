@@ -1,0 +1,51 @@
+{
+  "_comment": "Seed jurisdiction + department config. City polygons are APPROXIMATE circles (boundary_verified=false) used only to decide which city a point is in; points outside the conservative 'core' go to review. Replace with official GeoJSON via POST /api/admin/jurisdictions/geojson. Department mappings with verified=false always go to review. Verified on 2026-12-18 from the source URLs given.",
+  "cities": [
+    {"city": "Bengaluru", "district": "Bengaluru Urban", "center": [12.9716, 77.5946], "core_radius_m": 9000, "extent_radius_m": 18000,
+     "boundary_source": "Approximate circle around city centre (NOT official). GBA area is ~712 km2 across 5 city corporations."},
+    {"city": "Mysuru", "district": "Mysuru", "center": [12.3052, 76.6552], "core_radius_m": 4000, "extent_radius_m": 9000,
+     "boundary_source": "Approximate circle around city centre (NOT official). Replace with MCC ward GeoJSON."}
+  ],
+  "departments": [
+    {"code": "BESCOM", "name": "BESCOM - Electricity Distribution", "authority": "Bangalore Electricity Supply Company Ltd", "city": "Bengaluru", "verified": true, "source_url": "https://bescom.karnataka.gov.in"},
+    {"code": "BWSSB", "name": "BWSSB - Water Supply & Sewerage", "authority": "Bangalore Water Supply and Sewerage Board", "city": "Bengaluru", "verified": true, "source_url": "https://bwssb.karnataka.gov.in"},
+    {"code": "GBA-CENTRAL", "name": "Bengaluru Central City Corporation", "authority": "Greater Bengaluru Authority", "city": "Bengaluru", "verified": true, "source_url": "https://en.wikipedia.org/wiki/Administrative_divisions_of_Bengaluru"},
+    {"code": "GBA-NORTH", "name": "Bengaluru North City Corporation", "authority": "Greater Bengaluru Authority", "city": "Bengaluru", "verified": true, "source_url": "https://en.wikipedia.org/wiki/Administrative_divisions_of_Bengaluru"},
+    {"code": "GBA-SOUTH", "name": "Bengaluru South City Corporation", "authority": "Greater Bengaluru Authority", "city": "Bengaluru", "verified": true, "source_url": "https://en.wikipedia.org/wiki/Administrative_divisions_of_Bengaluru"},
+    {"code": "GBA-EAST", "name": "Bengaluru East City Corporation", "authority": "Greater Bengaluru Authority", "city": "Bengaluru", "verified": true, "source_url": "https://en.wikipedia.org/wiki/Administrative_divisions_of_Bengaluru"},
+    {"code": "GBA-WEST", "name": "Bengaluru West City Corporation", "authority": "Greater Bengaluru Authority", "city": "Bengaluru", "verified": true, "source_url": "https://en.wikipedia.org/wiki/Administrative_divisions_of_Bengaluru"},
+    {"code": "BLR-TRAFFIC", "name": "Traffic signal maintenance (Bengaluru) - TO VERIFY", "authority": "Unverified", "city": "Bengaluru", "verified": false, "source_url": null},
+    {"code": "CESC", "name": "CESC Mysore - Electricity Distribution", "authority": "Chamundeshwari Electricity Supply Corporation Ltd", "city": "Mysuru", "verified": true, "source_url": "https://en.wikipedia.org/wiki/Chamundeshwari_Electricity_Supply_Corporation"},
+    {"code": "MCC-SWM", "name": "MCC - Solid Waste Management", "authority": "Mysuru City Corporation", "city": "Mysuru", "verified": true, "source_url": "https://nl.ircwash.org/sites/default/files/mysore.pdf"},
+    {"code": "MCC-WATER", "name": "MCC - Water Supply", "authority": "Mysuru City Corporation", "city": "Mysuru", "verified": true, "source_url": "https://starofmysore.com/?p=146954"},
+    {"code": "MCC-ELEC", "name": "MCC - Electrical (Streetlights) Division", "authority": "Mysuru City Corporation", "city": "Mysuru", "verified": true, "source_url": "https://starofmysore.com/?p=417913"},
+    {"code": "MCC-ENGG", "name": "MCC - Engineering (Roads, Drains, Public Works)", "authority": "Mysuru City Corporation", "city": "Mysuru", "verified": false, "source_url": null},
+    {"code": "MCC-HORT", "name": "MCC - Horticulture (Trees)", "authority": "Mysuru City Corporation", "city": "Mysuru", "verified": false, "source_url": null}
+  ],
+  "rules": [
+    {"city": "Bengaluru", "category": "electrical", "department": "BESCOM", "verified": true},
+    {"city": "Bengaluru", "category": "water_leakage", "department": "BWSSB", "verified": true},
+    {"city": "Bengaluru", "category": "sewage_overflow", "department": "BWSSB", "verified": true},
+    {"city": "Bengaluru", "category": "pothole", "requires_road_owner": true, "verified": true, "note": "Municipal roads belong to the local city corporation; highways may be PWD/NHAI."},
+    {"city": "Bengaluru", "category": "damaged_road", "requires_road_owner": true, "verified": true},
+    {"city": "Bengaluru", "category": "garbage", "requires_level": "corporation", "verified": true},
+    {"city": "Bengaluru", "category": "streetlight", "requires_level": "corporation", "verified": true},
+    {"city": "Bengaluru", "category": "fallen_tree", "requires_level": "corporation", "verified": true},
+    {"city": "Bengaluru", "category": "flooding", "requires_level": "corporation", "verified": true},
+    {"city": "Bengaluru", "category": "public_infrastructure", "requires_level": "corporation", "verified": true},
+    {"city": "Bengaluru", "category": "traffic_signal", "department": "BLR-TRAFFIC", "verified": false, "note": "Maintenance responsibility for signals not verified."},
+    {"city": "Mysuru", "category": "electrical", "department": "CESC", "verified": true},
+    {"city": "Mysuru", "category": "garbage", "department": "MCC-SWM", "verified": true},
+    {"city": "Mysuru", "category": "water_leakage", "department": "MCC-WATER", "verified": true},
+    {"city": "Mysuru", "category": "streetlight", "department": "MCC-ELEC", "verified": true},
+    {"city": "Mysuru", "category": "sewage_overflow", "department": "MCC-ENGG", "verified": false},
+    {"city": "Mysuru", "category": "pothole", "requires_road_owner": true, "verified": true},
+    {"city": "Mysuru", "category": "damaged_road", "requires_road_owner": true, "verified": true},
+    {"city": "Mysuru", "category": "fallen_tree", "department": "MCC-HORT", "verified": false},
+    {"city": "Mysuru", "category": "flooding", "department": "MCC-ENGG", "verified": false},
+    {"city": "Mysuru", "category": "public_infrastructure", "department": "MCC-ENGG", "verified": false},
+    {"city": "Mysuru", "category": "traffic_signal", "verified": false, "note": "Maintenance responsibility for signals not verified."}
+  ],
+  "corporation_categories": ["garbage", "streetlight", "fallen_tree", "flooding", "public_infrastructure"],
+  "corporation_codes": {"Bengaluru Central": "GBA-CENTRAL", "Bengaluru North": "GBA-NORTH", "Bengaluru South": "GBA-SOUTH", "Bengaluru East": "GBA-EAST", "Bengaluru West": "GBA-WEST"}
+}

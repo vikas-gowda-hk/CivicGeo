@@ -1,0 +1,2 @@
+Python 3.13.18
+PostgreSQL 16 + PostGIS 3.4; Node v22.23.5; run on 2026-12-17
